@@ -1,0 +1,56 @@
+#container,ul,p,a,h2{
+    display: inline-block;
+    h2{
+        position: relative;
+        left: 200px;
+    }
+}
+#container{
+    border-bottom: 3px solid black;
+}
+    #login-form{
+        background-color: red;
+        margin: 0 200px;
+        margin-bottom: 20px;
+    }
+    a{
+        color: aliceblue;
+        margin: 0 100px;
+        font-weight: bolder;
+        font-size: 20px;
+    }
+    p{
+        display: block;
+    }
+    img{
+        float: left;
+        margin-right: 20px;
+        margin-left: 200px;
+    }
+    .one{
+        display: inline-block;
+    }
+    .head{
+        display: inline-block;
+    }
+    .help-me{
+        display: block;
+        clear: both;
+        position: relative;
+        left: 20000px;
+    }
+    .help{
+        display: block;
+        clear: both;
+        position: relative;
+        left: 200px;
+    }
+    .container2{
+        position: relative;
+        left: 200px;
+    }
+    .let{
+        color: red;
+        margin-left: 200px;
+        font-size: 20px;
+    }
